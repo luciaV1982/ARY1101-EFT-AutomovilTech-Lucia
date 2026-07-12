@@ -1,4 +1,4 @@
-services:
+﻿services:
   frontend:
     image: 227774197533.dkr.ecr.us-east-1.amazonaws.com/tienda-vehiculos-frontend:latest
     container_name: tienda-vehiculos-frontend
