@@ -1,0 +1,30 @@
+# Variables sensibles
+.env
+*.pem
+*.key
+
+# Archivos temporales
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+
+# VS Code
+.vscode/
+
+# Archivos de sistema y respaldo
+*.bak
+*.swp
+~$*.docx
+~$*.pptx
